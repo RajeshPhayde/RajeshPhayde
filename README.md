@@ -1,15 +1,21 @@
-👋 Hi there, I'm **Rajesh Phayde**!
+# 💫 About Me:
+💻 Backend-Focused Full Stack Developer with 2.5+ years of experience building scalable web applications using Node.js, NestJS, Express.js, MongoDB, Angular, and React.js.<br><br>🔭 Currently working as an Associate Software Developer at Exto Project Solutions, architecting enterprise RESTful APIs, optimizing complex MongoDB aggregation pipelines, and building Angular reporting dashboards.<br><br>💼 Previously built core ERP modules at QuGates Technology—implementing RFC-compliant OAuth 2.0 SSO, real-time Socket.IO notifications, and live biometric attendance syncing with MSSQL.<br><br>⚡ Passionate about backend performance and database optimization—previously reduced average API response times from ~5s to <100ms.<br><br>🛠️ Experienced with DevOps and deployment workflows using Docker, Nginx, Jenkins, Prometheus, and Grafana.<br><br>🌐 Open-source contributor (Team Shiksha / OpenLogo) and clean-code advocate who enjoys solving production bottlenecks.
 
-🌱 I'm a passionate full-stack developer, focusing on building robust and scalable applications using the **MERN stack** (MongoDB, Express.js, React, Node.js) and **NestJS** for building efficient server-side applications.
 
-🔧 **Current Focus**:
-- Learning and mastering **NestJS** to build scalable, maintainable, and enterprise-grade backend applications.
-- Exploring modern features of **NestJS** like decorators, modules, services, and guards for creating clean and efficient server-side logic.
+## 🌐 Socials:
+[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:rajeshphayde97@gmail.com) 
 
-💻 **What I do**: 
-- I design full-stack web applications and APIs using **MERN stack** and **NestJS**.
-- I’m constantly improving my skills in backend development, microservices, and advanced **TypeScript** features.
+# 💻 Tech Stack:
+![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge&logo=angularjs&logoColor=white) ![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=for-the-badge&logo=chart.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge&logo=angularjs&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![Sequelize](https://img.shields.io/badge/Sequelize-52B0E7?style=for-the-badge&logo=Sequelize&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=rajeshphayde&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=rajeshphayde&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=rajeshphayde&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-📫 **Reach out**:
-- Feel free to email me at [rajeshphayde97@gmail.com](mailto:rajeshphayde97@gmail.com).
-- Check out my repositories to see the latest projects I'm working on!
+## 🏆 GitHub Trophies
+![](https://github-profile-trophy.vercel.app/?username=rajeshphayde&theme=radical&no-frame=false&no-bg=false&margin-w=4)
+
+---
+[![](https://komarev.com/ghpvc/?username=rajeshphayde&icon=0&color=0)](https://visitcount.itsvg.in)
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
